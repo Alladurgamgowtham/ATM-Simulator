@@ -149,7 +149,7 @@ The transaction history is stored in RAM and is cleared when the system restarts
 
 ## System Block Diagram
 
-![System Block Diagram](ATM_System_Block_Diagram.png)
+![ATM Simulator Block Diagram](blockdiagram.png)
 ## Hardware Requirements
 
 | Component | Function |
